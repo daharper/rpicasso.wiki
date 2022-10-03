@@ -2,5 +2,5 @@
 
 ## Processes
 
-- Quotes to Sales Invoice
+- Quote to Sales Invoice
 - Sales Applications to Sales Certificates
